@@ -6,7 +6,6 @@ authors = ["Akatsuki Rui <akiirui@outlook.com>"]
 description = "Play website videos and songs with mpv & yt-dlp"
 license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/akiirui/mpv-handler"
 repository = "https://github.com/akiirui/mpv-handler"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
